@@ -66,6 +66,6 @@ Bir kez kurduktan sonra uygulama yeni sürümleri kendisi haber verir.
 
 <div align="center">
 
-**Glowmere Labs** · [@glowmerelabs](https://github.com/GlowmereLabs)
+**Glowmere Labs** · [Instagram](https://instagram.com/glowmerelabs) · [TikTok](https://tiktok.com/@glowmerelabs)
 
 </div>
