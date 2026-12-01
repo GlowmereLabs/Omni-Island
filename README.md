@@ -2,29 +2,11 @@
 
 # Omni Island
 
-**130+ özellik · 400+ ayar · tek bir ada**
+**130+ features · 400+ settings · one island**
 
-[Türkçe](#türkçe) · [English](#english) · [Русский](#русский)
+[English](#english) · [Русский](#русский) · [Türkçe](#türkçe)
 
 </div>
-
----
-
-## Türkçe
-
-Ekranının en tepesindeki o küçük siyah nokta artık boş durmuyor. En küçük köşe, en çok işi yapan yer oldu.
-
-Omni Island o alanı canlandırır. Neler yapabildiğini burada saymıyoruz. 130'dan fazla özellik ve 400'ü aşkın ayar var, keşfetmesi sana kalmış.
-
-### 🔒 Gizlilik
-
-Hiçbir veri toplamıyoruz, saklamıyoruz ya da kimseyle paylaşmıyoruz. Reklam, analitik ve hesap yok.
-
-Bildirimlerin ve ekrandaki bilgiler yalnızca telefonunda işlenir, hiçbir yere gönderilmez ve kaydedilmez. Uygulama internete yalnızca iki şey için bağlanır: şarkı sözlerini getirmek için çalan şarkının adı [LRCLIB](https://lrclib.net)'e gönderilir, yeni sürüm olup olmadığına da GitHub'dan bakılır.
-
-**[→ Son sürümü indir](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
-
-Bir kez kurduktan sonra uygulama yeni sürümleri kendisi haber verir.
 
 ---
 
@@ -61,6 +43,24 @@ Omni Island оживляет её. Мы не будем перечислять, 
 **[→ Скачать последнюю версию](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
 
 Установите один раз, и приложение само сообщит о новой версии.
+
+---
+
+## Türkçe
+
+Ekranının en tepesindeki o küçük siyah nokta artık boş durmuyor. En küçük köşe, en çok işi yapan yer oldu.
+
+Omni Island o alanı canlandırır. Neler yapabildiğini burada saymıyoruz. 130'dan fazla özellik ve 400'ü aşkın ayar var, keşfetmesi sana kalmış.
+
+### 🔒 Gizlilik
+
+Hiçbir veri toplamıyoruz, saklamıyoruz ya da kimseyle paylaşmıyoruz. Reklam, analitik ve hesap yok.
+
+Bildirimlerin ve ekrandaki bilgiler yalnızca telefonunda işlenir, hiçbir yere gönderilmez ve kaydedilmez. Uygulama internete yalnızca iki şey için bağlanır: şarkı sözlerini getirmek için çalan şarkının adı [LRCLIB](https://lrclib.net)'e gönderilir, yeni sürüm olup olmadığına da GitHub'dan bakılır.
+
+**[→ Son sürümü indir](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
+
+Bir kez kurduktan sonra uygulama yeni sürümleri kendisi haber verir.
 
 ---
 
