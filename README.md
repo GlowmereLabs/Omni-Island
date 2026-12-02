@@ -24,6 +24,8 @@ Your notifications and on-screen information are processed only on your phone an
 
 **[→ Download the latest release](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
 
+Requires Android 11 or newer.
+
 Install it once and the app will tell you when a new version is out.
 
 ---
@@ -42,6 +44,8 @@ Omni Island оживляет её. Мы не будем перечислять, 
 
 **[→ Скачать последнюю версию](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
 
+Требуется Android 11 или новее.
+
 Установите один раз, и приложение само сообщит о новой версии.
 
 ---
@@ -59,6 +63,8 @@ Hiçbir veri toplamıyoruz, saklamıyoruz ya da kimseyle paylaşmıyoruz. Reklam
 Bildirimlerin ve ekrandaki bilgiler yalnızca telefonunda işlenir, hiçbir yere gönderilmez ve kaydedilmez. Uygulama internete yalnızca iki şey için bağlanır: şarkı sözlerini getirmek için çalan şarkının adı [LRCLIB](https://lrclib.net)'e gönderilir, yeni sürüm olup olmadığına da GitHub'dan bakılır.
 
 **[→ Son sürümü indir](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
+
+Android 11 veya üzeri gerekir.
 
 Bir kez kurduktan sonra uygulama yeni sürümleri kendisi haber verir.
 
