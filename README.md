@@ -26,6 +26,8 @@ Your notifications and on-screen information are processed only on your phone an
 
 Requires Android 11 or newer.
 
+Already have Omni Island? Just install the new APK over it — no need to uninstall. Your settings are kept.
+
 Install it once and the app will tell you when a new version is out.
 
 ---
@@ -45,6 +47,8 @@ Omni Island оживляет её. Мы не будем перечислять, 
 **[→ Скачать последнюю версию](https://github.com/GlowmereLabs/Omni-Island/releases/latest)**
 
 Требуется Android 11 или новее.
+
+Уже установлен Omni Island? Просто установите новый APK поверх — удалять не нужно. Настройки сохранятся.
 
 Установите один раз, и приложение само сообщит о новой версии.
 
@@ -66,12 +70,14 @@ Bildirimlerin ve ekrandaki bilgiler yalnızca telefonunda işlenir, hiçbir yere
 
 Android 11 veya üzeri gerekir.
 
+Omni Island zaten yüklü mü? Yeni APK'yı üzerine kurman yeterli, silmene gerek yok. Ayarların korunur.
+
 Bir kez kurduktan sonra uygulama yeni sürümleri kendisi haber verir.
 
 ---
 
 <div align="center">
 
-**Glowmere Labs** · [Instagram](https://instagram.com/glowmerelabs) · [TikTok](https://tiktok.com/@glowmerelabs)
+**Glowmere Labs** · [Telegram](https://t.me/omniisland) · [Instagram](https://instagram.com/glowmerelabs) · [TikTok](https://tiktok.com/@glowmerelabs)
 
 </div>
