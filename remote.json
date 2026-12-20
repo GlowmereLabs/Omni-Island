@@ -1,18 +1,18 @@
 {
   "messages": [
     {
-      "id": "tester-1",
+      "id": "tester-2",
       "mode": "notice",
       "title": {
-        "en": "Become an Omni Island tester 🙌"
+        "en": "Omni Island needs testers 🙌"
       },
       "text": {
-        "en": "Omni Island is coming to Google Play, but Google requires testers first. Want to help? It takes 2 minutes.\n\n1. Tap \"Join test\" below, then tap \"Join group\".\n2. Open this link and tap \"Become a tester\":\nplay.google.com/apps/testing/com.glowmerelabs.omniisland\n3. Install the app from Google Play:\nplay.google.com/store/apps/details?id=com.glowmerelabs.omniisland\n\nUse the same Google account for all steps.\nKeep the app installed for 14 days. That's all.\n\nQuestions? Write to us on Telegram: t.me/omniisland\n\nAlready joined? You can close this message."
+        "en": "Omni Island is coming to Google Play, but Google requires at least 12 testers first.\n\nWatch the short video on YouTube to see how to become a tester. It takes 2 minutes.\n\nAlready a tester? You can close this message. Thank you! 🙏"
       },
       "button": {
-        "en": "Join test"
+        "en": "Watch on YouTube"
       },
-      "url": "https://groups.google.com/g/omniisland-test"
+      "url": "https://youtube.com/shorts/jVXWTdeod1w"
     }
   ]
 }
