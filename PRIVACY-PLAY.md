@@ -5,7 +5,7 @@
 This policy applies to the Omni Island app on Google Play (`com.glowmerelabs.omniisland`).
 Bu politika Google Play'deki Omni Island uygulaması (`com.glowmerelabs.omniisland`) için geçerlidir.
 
-Last updated · Son güncelleme: 2026-12-25
+Last updated · Son güncelleme: 2026-12-26
 
 ---
 
@@ -36,12 +36,9 @@ None of this is included in Android's cloud backup. It leaves your phone only if
 
 ### What goes online
 The app itself connects to the internet only for these:
-1. **Version check:** A small file on GitHub is read to check whether your version is still supported. No personal data is sent.
-2. **Fonts:** If you pick a downloadable font, it is downloaded from the Google Fonts collection on GitHub. Only the font name is requested.
+1. **Version check:** A small file is read to check whether your version is still supported. Nothing about you is added to it.
+2. **Fonts:** If you pick a downloadable font, it is downloaded from the Google Fonts collection. Only the font name is requested.
 3. **Album covers:** If your music app gives a web link for the cover instead of the picture itself, that one picture is downloaded from that link.
-4. **Purchases:** Any in-app purchase or subscription is handled entirely by Google Play. We never see your payment details.
-
-As with any website you open, these services receive basic connection info such as your IP address. We never receive or store it. Their own privacy policies apply.
 
 Links you open, such as a meeting or our social pages, open in your browser or the related app. The voices of the characters in the navigation view are read by your phone's own text-to-speech engine; it is given only ready-made lines from the app, never your data.
 
@@ -49,19 +46,16 @@ Links you open, such as a meeting or our social pages, open in your browser or t
 Display over other apps, notification access, accessibility, notifications, calendar (meetings), Bluetooth (headphone info), modify system settings (screen brightness from the island), set wallpaper, vibration, keeping the phone awake briefly, foreground service, internet, and network and Wi-Fi state. Each is used only for the features described in this policy. Optional ones are asked for only when you turn on the related feature, and you can turn them off at any time in your phone's settings.
 
 ### Bug reports
-Nothing is sent automatically. If the app crashes, you can choose to share the report; it contains the app version, phone model, Android version and technical details of the crash. You see it before you send it and you choose where it goes.
+Nothing is sent automatically. When you report a bug, your email app opens and the app version, phone model, Android version and, if there is one, the technical details of the last crash are written into the message. You see all of it before you send it, and it is sent only if you send it.
 
 ### Deleting your data
 Everything the app keeps is on your phone. Uninstalling the app or clearing its data removes all of it. Backup files and pictures you saved elsewhere yourself stay until you delete them.
-
-### Children
-The app is not directed at children.
 
 ### Changes
 When this policy changes, the date at the top changes too.
 
 ### Contact
-Questions? Reach us on Telegram: [t.me/omniisland](https://t.me/omniisland)
+Questions? Email us at [glowmerelabs@gmail.com](mailto:glowmerelabs@gmail.com) or reach us on Telegram: [t.me/omniisland](https://t.me/omniisland)
 
 ---
 
@@ -92,12 +86,9 @@ Bunların hiçbiri Android'in bulut yedeğine girmez. Yalnızca sen yedek dışa
 
 ### İnternete gidenler
 Uygulamanın kendisi internete yalnızca şunlar için bağlanır:
-1. **Sürüm kontrolü:** Sürümünün hâlâ desteklenip desteklenmediğini görmek için GitHub'daki küçük bir dosya okunur. Hiçbir kişisel veri gönderilmez.
-2. **Yazı tipleri:** İndirilebilir bir yazı tipi seçersen, GitHub'daki Google Fonts koleksiyonundan indirilir. Yalnızca yazı tipinin adı istenir.
+1. **Sürüm kontrolü:** Sürümünün hâlâ desteklenip desteklenmediğini görmek için küçük bir dosya okunur. Bu sırada seninle ilgili hiçbir bilgi eklenmez.
+2. **Yazı tipleri:** İndirilebilir bir yazı tipi seçersen, Google Fonts koleksiyonundan indirilir. Yalnızca yazı tipinin adı istenir.
 3. **Albüm kapakları:** Müzik uygulaman kapağın resmi yerine bir web bağlantısı verirse, yalnızca o resim o bağlantıdan indirilir.
-4. **Satın almalar:** Uygulama içi satın alma ya da abonelik tamamen Google Play tarafından yapılır. Ödeme bilgilerini hiçbir zaman görmeyiz.
-
-Açtığın her web sitesinde olduğu gibi, bu servisler IP adresi gibi temel bağlantı bilgilerini alır. Biz bu bilgiyi hiçbir zaman almıyor ve saklamıyoruz. Kendi gizlilik politikaları geçerlidir.
 
 Açtığın bağlantılar (ör. toplantı ya da sosyal medya sayfalarımız) tarayıcında ya da ilgili uygulamada açılır. Navigasyon görünümündeki karakterlerin sözlerini telefonunun kendi okuma sesi okur; ona yalnızca uygulamadaki hazır sözler verilir, senin verilerin verilmez.
 
@@ -105,16 +96,13 @@ Açtığın bağlantılar (ör. toplantı ya da sosyal medya sayfalarımız) tar
 Diğer uygulamaların üzerinde gösterme, bildirim erişimi, erişilebilirlik, bildirimler, takvim (toplantılar), Bluetooth (kulaklık bilgisi), sistem ayarlarını değiştirme (adadan ekran parlaklığı), duvar kağıdı ayarlama, titreşim, telefonu kısa süre uyanık tutma, ön plan hizmeti, internet, ağ ve Wi-Fi durumu. Her biri yalnızca bu politikada anlatılan özellikler için kullanılır. İsteğe bağlı olanlar yalnızca ilgili özelliği açtığında istenir; istediğin zaman telefonunun ayarlarından kapatabilirsin.
 
 ### Hata raporları
-Hiçbir şey kendiliğinden gönderilmez. Uygulama çökerse raporu paylaşmayı seçebilirsin; raporda uygulama sürümü, telefon modeli, Android sürümü ve çökmenin teknik ayrıntıları bulunur. Göndermeden önce görürsün ve nereye gideceğini sen seçersin.
+Hiçbir şey kendiliğinden gönderilmez. Hata bildirirken e-posta uygulaman açılır; uygulama sürümü, telefon modeli, Android sürümü ve varsa son çökmenin teknik ayrıntıları mesaja yazılır. Göndermeden önce hepsini görürsün; sen göndermezsen gitmez.
 
 ### Verilerini silme
 Uygulamanın tuttuğu her şey telefonundadır. Uygulamayı kaldırmak ya da verilerini temizlemek hepsini siler. Başka bir yere kendin kaydettiğin yedekler ve resimler sen silene kadar kalır.
-
-### Çocuklar
-Uygulama çocuklara yönelik değildir.
 
 ### Değişiklikler
 Bu politika değişince en üstteki tarih de değişir.
 
 ### İletişim
-Soruların için Telegram: [t.me/omniisland](https://t.me/omniisland)
+Soruların için e-posta: [glowmerelabs@gmail.com](mailto:glowmerelabs@gmail.com) ya da Telegram: [t.me/omniisland](https://t.me/omniisland)
